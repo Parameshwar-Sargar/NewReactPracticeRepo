@@ -5,6 +5,7 @@ import './App.css'
 import Navbar  from './navbar'
 import TextAreaComponent from './textArea'
 import Task2 from './task2'
+import Task3 from './task3'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,7 +14,8 @@ function App() {
     <>
       <div className= "App">
         <Navbar/>
-        <Task2/>
+        <Task3/>
+        {/* <Task2/> */}
         {/* <TextAreaComponent/> */}
 
       </div>
