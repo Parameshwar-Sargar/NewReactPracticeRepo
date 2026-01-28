@@ -1,9 +1,11 @@
-import { useState } from "react";
+import { useContext, useState } from "react";
+import { CountContext } from "./CountContext";
 
 function Counter() {
 
-  const [count, setCount] = useState(0);
-
+  
+  
+  const { count, setCount } = useContext(CountContext);
   const increment = () => {
     setCount(count + 1);
   };

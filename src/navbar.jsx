@@ -53,6 +53,8 @@ function NavScrollExample() {
     <Button variant="dark" className='mx-2' as={Link} to="/Task2" >Task2</Button>
     <Button variant='outline-success' className='mx-2'  as={Link} to="/Task3" >Task3</Button>
     <Button variant='outline-success' className='mx-2'  as={Link} to="/Task4" >Task4</Button>
+     <Button variant='outline-success' className='mx-2'  as={Link} to="/list" >List</Button>
+    
     </>
   );
 }

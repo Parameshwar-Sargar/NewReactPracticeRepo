@@ -3,8 +3,12 @@ import Form from 'react-bootstrap/Form';
 import Row from 'react-bootstrap/Row';
 import Alert from 'react-bootstrap/Alert';
 import { useState } from 'react';
+import { CountContext } from './CountContext';
+import { useContext } from 'react';
 
 function Task4() {
+
+  const { count } = useContext(CountContext);
 
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -74,6 +78,11 @@ function Task4() {
 
       {error && <Alert variant="danger" className="mt-3">{error}</Alert>}
       {success && <Alert variant="success" className="mt-3">{success}</Alert>}
+
+
+
+       <h2>Task5 Counter madhala count ithe aahe  Page</h2>
+      <h1>Count from Context: {count}</h1>
     </>
   );
 }

@@ -9,6 +9,8 @@ import Task3 from './task3'
 import Task4 from './task4'
 import Counter from './task5'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { CountContext } from './CountContext'
+import List from './list'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -16,12 +18,13 @@ function App() {
   return (
     <>
 
+<CountContext.Provider value={{count, setCount}} >
 <BrowserRouter>
 
 <Navbar />
 <Routes>
 
-  
+  <Route path="/list" element={<List />} />
 <Route path="Task2" element={<Task2/>}/>
 <Route path="Task3" element={<Task3/>} />
 <Route path="/Task4" element={<Task4 />} />
@@ -32,7 +35,7 @@ function App() {
 </BrowserRouter>
 
 
-
+</CountContext.Provider>
 
 
       <div className= "App">
